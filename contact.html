@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact · Calissi Mall</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header>
+    <img src="img.jpeg" alt="Calissi Mall emblem" width="150">
+    <p>Calissi Mall</p>
+    <button type="button" id="dark-mode-toggle" name="dark-mode-toggle" aria-pressed="false">Dark mode</button>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="clothing.html">Clothing</a></li>
+        <li><a href="cosmetics.html">Cosmetics</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="visit.html">Visit</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section aria-labelledby="contact-heading">
+      <h1 id="contact-heading">Contact us</h1>
+
+      <p>Fill in the form and press Send. WhatsApp opens with your message ready to send to the owner.</p>
+
+      <form id="contact-form" action="https://wa.me/233200019055" method="get" target="_blank">
+        <p>
+          <label for="name">Name</label><br>
+          <input type="text" id="name" name="name" autocomplete="name" required>
+          <span class="error" id="name-error"></span>
+        </p>
+        <p>
+          <label for="email">Email</label><br>
+          <input type="email" id="email" name="email" autocomplete="email" required>
+          <span class="error" id="email-error"></span>
+        </p>
+        <p>
+          <label for="phone">Phone number</label><br>
+          <input type="tel" id="phone" name="phone" autocomplete="tel" required>
+          <span class="error" id="phone-error"></span>
+        </p>
+        <p>
+          <label for="interest">What are you asking about?</label><br>
+          <select id="interest" name="interest">
+            <option value="clothing">Clothing</option>
+            <option value="cosmetics">Cosmetics</option>
+            <option value="other">Something else</option>
+          </select>
+        </p>
+        <p>
+          <label for="message">Message</label><br>
+          <textarea id="message" name="text" rows="5" cols="40" required></textarea>
+          <span class="error" id="message-error"></span>
+        </p>
+        <button type="submit">Send message</button>
+        <p id="form-status" role="status"></p>
+      </form>
+    </section>
+
+    <section aria-labelledby="faq-heading">
+      <h2 id="faq-heading">Common questions</h2>
+      <details>
+        <summary>What do you sell?</summary>
+        <p>Clothing and cosmetics.</p>
+      </details>
+      <details>
+        <summary>How can I contact you?</summary>
+        <p>Use the form on this page.</p>
+      </details>
+      <details>
+        <summary>Where are you?</summary>
+        <p>Tech</p>
+      </details>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Calissi Mall. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
